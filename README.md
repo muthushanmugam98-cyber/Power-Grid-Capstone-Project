@@ -4,7 +4,7 @@ Muthu Shanmugam L (Group 19)
 
 ---
 
-1. Business Problem
+**1. Business Problem**
 
 PowerGrid Utilities Corporation operates an extensive electricity transmission and distribution network (transformers, switchgear, circuit breakers, substations, and transmission lines) across five regions. Rising urbanization, peak load growth, and severe weather have caused increasing unplanned outages, revenue losses, and regulatory penalties.
 
@@ -17,7 +17,7 @@ Currently, maintenance operations are **reactive** —crews intervene only after
 
 ---
 
-2. Dataset Overview
+**2. Dataset Overview**
 
 - **Source File:** `data/PowerGrid_Utility_Intelligence.csv` (included directly in this repository)
 - **Raw Dimensions:** 50,500 rows × 32 columns (asset metadata, electrical load, equipment health, maintenance history, weather metrics, outage history, financial impact, and legacy IDs)
@@ -31,7 +31,7 @@ Currently, maintenance operations are **reactive** —crews intervene only after
 
 ---
 
-3. Methodology
+**3. Methodology**
 
 ![Workflow Diagram](outputs/figures/workflow_diagram.png)
 
@@ -46,7 +46,7 @@ Currently, maintenance operations are **reactive** —crews intervene only after
 
 ---
 
-4. Key Results
+**4. Key Results**
 
 Model Performance (20% Holdout Test Set — 10,000 Assets)
 
@@ -81,7 +81,7 @@ Top Business Recommendations
 
 ---
 
-5. Repository Structure
+**5. Repository Structure**
 
 ```text
 powergrid-predictive-maintenance/
